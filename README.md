@@ -1,6 +1,6 @@
 # Hi, I'm İlker 👋
 
-QA & CX Analyst with 3+ years in **Trust & Safety** and **Quality Assurance** (TELUS Digital, Yandex), now building my skills in **Data Analytics**.
+QA & CX Analyst with 2.5+ years in **Trust & Safety** and **Quality Assurance** (TELUS Digital, Yandex), now building my skills in **Data Analytics**.
 
 🔧 **Tools:** SQL · Excel · Power BI · Jira
 
