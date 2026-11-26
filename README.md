@@ -1,11 +1,11 @@
 # Hi, I'm İlker 👋
 
-QA & CX Analyst with 2.5+ years in **Trust & Safety** and **Quality Assurance** (TELUS Digital, Yandex), now building my skills in **Data Analytics**.
+I'm a QA & CX Analyst with 2.5+ years of experience in Trust & Safety and Quality Assurance, and right now I'm building my skills in Data Analytics.
 
-🔧 **Tools:** SQL · Excel · Power BI · Jira
+🔧 **Tools:** SQL, Excel, Power BI, Jira
 
-🌍 **Languages:** Turkish (native) · English (C1) · French (B2)
+🌍 **Languages:** Turkish (native), English (C1), French (B2)
 
-📊 **Currently:** working on data analysis projects using SQL and Power BI. See my repositories below.
+📊 **Currently:** working through data analytics projects using SQL and Power BI. Check out my repositories below.
 
-📫 [LinkedIn](https://www.linkedin.com/in/ilkerkulac)
+📫 **Find me:** [LinkedIn](https://www.linkedin.com/in/ilkerkulac)
